@@ -1,0 +1,8 @@
+streamlit
+pandas
+matplotlib
+plotly
+gspread
+google-auth
+fpdf
+openpyxl
