@@ -1,28 +1,26 @@
-# OWAA FACTORY SYSTEMS - By Olang Owaa, Lira, Uganda
+# OWAA Factory Production & Waste Dashboard
 
-I build live systems that show where a factory loses money.
+### Problem:
+Factories lose money when production is tracked on paper. The owner doesn't know daily output, target vs actual, or how much is wasted until the month ends — too late to fix it.
 
-## Live Demos - Try Now
+### Approach:
+I built a live Production Dashboard in Python + Streamlit. It tracks daily production by line and product, compares Target vs Actual, and calculates Waste % automatically. Works on phone with admin login.
 
-### 1) Production & Waste Dashboard
+### Finding (Demo Data):
+In this demo, the dashboard shows how Waste % and Target vs Actual expose the problem — one line wastes more than others, and one product consistently misses target. It proves a factory can see the loss daily instead of monthly.
+
+### Impact:
+No more month-end surprises. The owner can see daily performance, cut waste, and make decisions the same day.
+
+### Live Demo - Try Now
 Login: admin / admin123
-https://owaa-factory-appuction-dashboard-evsl7hveckjydmzr8ttdtk.streamlit.app/
+https://owaa-factory-appuction-dashboard-evd17nveckjydmzr8ttdtk.streamlit.app/
 
-Track daily production by line, product, target vs actual, waste %.
-
-### 2) Distributor System
-https://owaa-distributor-system-ceasbmhn82py5fswk9drrz.streamlit.app/
-
-Track distributors, orders, deliveries, payments, credit.
-
-### 3) Stock & Reorder System
-Login: store / store123 | john / super123 | admin / admin123
-https://owaa-factory-stock-system-xctuw2v2htzbwxexyg9hce.streamlit.app/
-
-Live stock, Days Left, Reorder Alerts, WhatsApp CEO, Purchase Orders.
-
-## What I Offer
-Give me 1 week of your Excel / paper records. In 7 days I show you live what you produce, what you sell, what stock you have left.
+### What It Does
+- Daily production by line & product
+- Target vs Actual
+- Waste % tracking
+- Admin login
 
 ## Contact
 Olang Owaa - Lira, Uganda
